@@ -1,0 +1,11 @@
+// DP-700 Episode 9 | Eventhouse Caching vs. Retention Policy Checks (KQL)
+// Companion code for: https://youtu.be/_ax9vjjzqpM
+//
+// Replace <YourKqlDatabaseName> with your Eventhouse KQL database name.
+// These read-only commands show the current database-level retention and caching policies.
+
+// 1. Inspect database retention policy
+.show database <YourKqlDatabaseName> policy retention
+
+// 2. Inspect database caching policy
+.show database <YourKqlDatabaseName> policy caching
